@@ -1,0 +1,2 @@
+print ("Infinity School")
+
